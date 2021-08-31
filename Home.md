@@ -55,3 +55,22 @@ Grooview.show {
 }
 ```
 
+### use ID with your Views
+TODO talk about setting and using IDs
+
+### RelativeLayout
+TODO talk about how to set rules
+
+### ListView
+TODO talk about how is handled child closure
+
+## ShowCase
+TODO Add GIF screenshots
+
+
+### Making toasts
+Just call the `toast()` function
+
+```groovy
+toast("Here is a toast")
+```
