@@ -13,8 +13,8 @@ Grooview allows to create UIs by specifying View graphs. Each node corresponds t
 
 ```groovy
 Grooview.show {
-  frameLayout() {
-    textView(text: 'Hello Grooview!', textColor: 0xffffffff, rippleEffect: true)
+  relativeLayout(width: match_parent, height: match_parent) {
+    textView(text: 'Hello Grooview!', centerInParent: true)
   }
 }
 ```
