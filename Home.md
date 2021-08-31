@@ -37,7 +37,7 @@ All view properties that have setters can be set in Grooview. There is also some
 - `height` : sets the layout param height (in pixels, or `match_parent`, or `wrap_content`)
 - `rippleEffect` : sets the view clickable and adds a ripple effect when clicking on it
 
-## Use device-specific dimensions
+### Use device-specific dimensions
 You can easily convert SP, DP into pixels with the `PixelCategory`, a [Groovy category](https://docs.groovy-lang.org/latest/html/api/groovy/lang/Category.html)
 
 ```groovy
